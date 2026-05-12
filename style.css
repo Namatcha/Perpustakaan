@@ -1,0 +1,192 @@
+/* Dark Cyber Theme */
+:root {
+    --bg-dark: #0a0b10;
+    --card-bg: #161b22;
+    --neon-blue: #00f2ff;
+    --neon-purple: #bc13fe;
+    --text-color: #e6edf3;
+    --border-color: #30363d;
+    --accent-red: #ff2e63;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-color);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h2 {
+    color: var(--neon-blue);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px rgba(0, 242, 255, 0.5);
+    border-bottom: 2px solid var(--neon-blue);
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+/* Navigasi / Link */
+a {
+    color: var(--neon-blue);
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: var(--neon-purple);
+    text-shadow: 0 0 8px var(--neon-purple);
+}
+
+/* Tabel */
+table {
+    width: 100%;
+    max-width: 900px;
+    border-collapse: collapse;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    margin-top: 20px;
+}
+
+th {
+    background-color: #0d1117;
+    color: var(--neon-blue);
+    padding: 15px;
+    text-transform: uppercase;
+    font-size: 14px;
+    border-bottom: 2px solid var(--border-color);
+}
+
+td {
+    padding: 12px 15px;
+    border-bottom: 1px solid var(--border-color);
+    text-align: center;
+}
+
+tr:hover {
+    background-color: rgba(0, 242, 255, 0.05);
+}
+
+/* Form Styling */
+form {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid var(--neon-blue);
+    box-shadow: 0 0 15px rgba(0, 242, 255, 0.2);
+    width: 350px;
+    line-height: 2.5;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    background: #0d1117;
+    border: 1px solid var(--border-color);
+    color: white;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--neon-blue);
+    box-shadow: 0 0 5px var(--neon-blue);
+}
+
+/* Tombol */
+button {
+    width: 100%;
+    padding: 10px;
+    background: transparent;
+    border: 2px solid var(--neon-blue);
+    color: var(--neon-blue);
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: var(--neon-blue);
+    color: var(--bg-dark);
+    box-shadow: 0 0 20px var(--neon-blue);
+}
+
+/* Khusus link Hapus / Logout */
+a[href*="delete"], a[href*="logout"] {
+    color: var(--accent-red);
+}
+
+a[href*="delete"]:hover, a[href*="logout"]:hover {
+    text-shadow: 0 0 8px var(--accent-red);
+}
+/* Container untuk tombol agar rapi */
+.action-container {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+/* Gaya Dasar Tombol Navigasi */
+a[href] {
+    display: inline-block;
+    padding: 8px 20px;
+    border: 1px solid var(--neon-blue);
+    border-radius: 4px;
+    background: rgba(0, 242, 255, 0.05);
+    color: var(--neon-blue);
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+a[href]:hover {
+    background: var(--neon-blue);
+    color: var(--bg-dark);
+    box-shadow: 0 0 15px var(--neon-blue);
+    text-shadow: none;
+}
+
+/* Tombol Logout (Warna Merah Neon) */
+a[href*="logout"] {
+    border-color: var(--accent-red);
+    color: var(--accent-red);
+    background: rgba(255, 46, 99, 0.05);
+}
+
+a[href*="logout"]:hover {
+    background: var(--accent-red);
+    color: white;
+    box-shadow: 0 0 15px var(--accent-red);
+}
+
+/* Tombol di dalam tabel (Edit/Hapus/Pinjam) */
+td a {
+    padding: 5px 12px !important;
+    font-size: 11px !important;
+    margin: 2px;
+}
+
+/* Tombol Tambah/Riwayat (Warna Ungu Neon) */
+a[href*="add"], a[href*="riwayat"] {
+    border-color: var(--neon-purple);
+    color: var(--neon-purple);
+}
+
+a[href*="add"]:hover, a[href*="riwayat"]:hover {
+    background: var(--neon-purple);
+    color: white;
+    box-shadow: 0 0 15px var(--neon-purple);
+}
